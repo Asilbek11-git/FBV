@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maqolalar</title>
+</head>
+<body>
+    <h1>Barcha maqolalar</h1>
+    <p>Jami maqolalar :{{jami}}</p>
+    <p>{{ sana }}</p>
+
+
+    {% if maqolalar %}
+        <ul>
+            {% for maqola in maqolalar %}
+                <li>
+                    <h3>{{ maqola.sarlavha }}</h3>
+                    <p>{{ maqola.matn }}</p>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>Hozircha maqolalar mavjud emas.</p>
+    {% endif %}
+
+
+
+
+
